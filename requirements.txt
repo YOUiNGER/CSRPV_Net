@@ -1,0 +1,2 @@
+# Install the full model and training dependencies from pyproject.toml.
+-e .[full]

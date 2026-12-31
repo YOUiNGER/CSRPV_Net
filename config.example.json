@@ -1,0 +1,8 @@
+{
+  "source_images": "",
+  "source_masks": "",
+  "checkpoint": "",
+  "scene_images": "",
+  "output": "",
+  "device": "auto"
+}
